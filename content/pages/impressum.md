@@ -21,7 +21,7 @@ E-Mail: [david@girnstein.studio](mailto:david@girnstein.studio)
 
 Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV: David Girnstein
 
-Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: 214/5069/5812
+Steuernummer: 214/5069/5812
 
 ::section Datenschutz | 02
 

@@ -9,7 +9,7 @@ description: "Portfolio von David Girnstein: Projektmanagement, Tech & AI, Film,
 og_image: /assets/pages/home-hero.jpg
 email: david@girnstein.studio
 linkedin: https://www.linkedin.com/in/davidgirnstein/
-instagram: https://www.instagram.com/girni._/
+instagram: https://www.instagram.com/david_girnstein/
 location: "Cologne, Germany"
 available: "Mo–Fr 9–17 & nach Absprache"
 expertise: [Organisation, Tech, Design]
